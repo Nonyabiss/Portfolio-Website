@@ -1,0 +1,23 @@
+body {
+    background-color: cyan;  
+}
+
+p {
+    color:green;
+    font-family:'Courier New', Courier, monospace;
+    font-weight:100;
+}
+
+pre {   
+    color:green;
+    font-size: 14px;
+    font-family:'Courier New', Courier, monospace;
+}
+
+h1 {
+    color:blue
+}
+
+h2 {
+    color:blue
+}
